@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "everything-homepage",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}
